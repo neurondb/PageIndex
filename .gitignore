@@ -1,0 +1,65 @@
+# Binaries
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Go coverage and profiling
+*.out
+coverage.out
+coverage.html
+*.prof
+cpu.prof
+mem.prof
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Runtime output (CLI default --output-dir)
+results/
+logs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.log
+
+# Python (if any tooling is used)
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+
+# Air / live-reload (if used)
+tmp/

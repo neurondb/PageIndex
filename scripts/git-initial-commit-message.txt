@@ -1,0 +1,7 @@
+Add initial PageIndex Go library
+
+- PDF and Markdown hierarchical indexing pipeline
+- Optional LLM integration (OpenAI, Anthropic)
+- CLI and pkg/pageindex public API
+
+Standalone repository; import path matches go.mod module line.

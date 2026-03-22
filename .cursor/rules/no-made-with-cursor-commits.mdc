@@ -1,0 +1,12 @@
+---
+description: Never add Made-with Cursor or tool trailers to git commits
+---
+
+# Git commits — no IDE attribution trailers
+
+When creating or amending commits in this repository:
+
+- **Do not** add `Made-with: Cursor` or any similar tool/IDE attribution line to commit messages.
+- **Do not** add `Co-authored-by: Cursor` or agent attribution trailers.
+
+Follow [docs/contributing.md](docs/contributing.md). Contributors should run `make install-git-hooks` so the `commit-msg` hook removes accidental `Made-with:` lines.
