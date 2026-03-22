@@ -158,3 +158,25 @@ func formatStructureForDescription(nodes []*Node) string {
 	}
 	return result
 }
+
+// GenerateSummariesForStructureWithModel runs GenerateSummariesForStructure using an LLM client
+// constructed from model. Intended for callers outside this module that cannot import internal/llm
+// (for example a c-shared bridge).
+func GenerateSummariesForStructureWithModel(nodes []*Node, model string) error {
+	ctx := context.Background()
+	client, err := llm.NewClient(model)
+	if err != nil {
+		return err
+	}
+	return GenerateSummariesForStructure(ctx, nodes, model, client)
+}
+
+// GenerateDocDescriptionWithModel runs GenerateDocDescription using an LLM client constructed from model.
+func GenerateDocDescriptionWithModel(nodes []*Node, model string) (string, error) {
+	ctx := context.Background()
+	client, err := llm.NewClient(model)
+	if err != nil {
+		return "", err
+	}
+	return GenerateDocDescription(ctx, nodes, model, client)
+}

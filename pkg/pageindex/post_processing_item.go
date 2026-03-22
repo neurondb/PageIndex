@@ -28,11 +28,11 @@ package pageindex
 
 // PostProcessingItem represents a flat TOC item before tree conversion
 type PostProcessingItem struct {
-	Structure     string
-	Title         string
-	PhysicalIndex *int
-	AppearStart   string
-	StartIndex    *int
-	EndIndex      *int
-	ListIndex     int
+	Structure     string `json:"structure"`
+	Title         string `json:"title"`
+	PhysicalIndex *int   `json:"physical_index,omitempty"`
+	AppearStart   string `json:"appear_start"`
+	StartIndex    *int   `json:"start_index,omitempty"`
+	EndIndex      *int   `json:"end_index,omitempty"`
+	ListIndex     int    `json:"list_index"`
 }
