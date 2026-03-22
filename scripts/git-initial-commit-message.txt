@@ -1,0 +1,22 @@
+Add initial PageIndex Go library (NeuronDB product)
+
+This commit imports the complete PageIndex tree: public API under
+pkg/pageindex (BuildFromPDF, BuildFromMarkdown, tree search, options),
+the pageindex CLI in cmd/pageindex, and internal packages for config,
+PDF and Markdown processing, TOC handling, token counting, LLM clients,
+structured logging, and tree utilities.  Example programs live under
+examples/.  Tests cover config, tokenizer, markdown, PDF helpers, and
+tree helpers where present.
+
+Repository hygiene includes MIT LICENSE, Makefile targets, Go module
+metadata (go.mod/go.sum), Dependabot and CI/release workflows under
+.github, issue and PR templates, CODE_OF_CONDUCT.md, SECURITY.md, and
+CHANGELOG.md following Keep a Changelog.
+
+Documentation is organized under docs/ with lowercase filenames
+(api.md, architecture.md, configuration.md, examples.md,
+getting-started.md, contributing.md).  README.md is the entry point;
+CONTRIBUTING.md points readers to docs/contributing.md for full
+contribution guidance.
+
+Standalone repository; Go import path github.com/neurondb/pageindex.

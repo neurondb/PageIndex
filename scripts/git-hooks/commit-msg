@@ -1,0 +1,10 @@
+#!/bin/sh
+# Strips IDE-injected commit footers (e.g. "Made-with: Cursor") before the
+# commit is finalized. Install: make install-git-hooks
+set -e
+msg="${1:?}"
+[ -f "$msg" ] || exit 0
+tmp="${msg}.strip.$$"
+awk '!/^[[:space:]]*[Mm]ade-[Ww]ith:/' "$msg" > "$tmp"
+mv "$tmp" "$msg"
+exit 0
