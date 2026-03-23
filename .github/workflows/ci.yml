@@ -61,11 +61,9 @@ jobs:
           cache: true
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v6
+        uses: golangci/golangci-lint-action@v7
         with:
-          # v2 releases use /v2 module path; binary install matches tagged assets and our version: "2" config.
           version: v2.11.4
-          install-mode: binary
           args: --timeout=10m
 
   build:
