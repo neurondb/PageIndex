@@ -63,9 +63,9 @@ jobs:
       - name: golangci-lint
         uses: golangci/golangci-lint-action@v6
         with:
-          # Pin v2 line: `latest` prebuilt can lag Go; `@latest` goinstall can pull incompatible config schema.
+          # v2 releases use /v2 module path; binary install matches tagged assets and our version: "2" config.
           version: v2.11.4
-          install-mode: goinstall
+          install-mode: binary
           args: --timeout=10m
 
   build:
