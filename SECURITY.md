@@ -22,7 +22,7 @@ Report by email (preferred for coordinated disclosure):
 - **Email**: [security@neurondb.ai](mailto:security@neurondb.ai)
 - **Subject**: `[PageIndex Security]` plus a brief description
 
-You may also use [GitHub private vulnerability reporting](https://github.com/neurondb/pageindex/security/advisories/new) when available.
+You may also use [GitHub private vulnerability reporting](https://github.com/neurondb/PageIndex/security/advisories/new).
 
 Please include the following information in your report:
 

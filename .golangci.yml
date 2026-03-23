@@ -1,0 +1,12 @@
+# golangci-lint v2 — keep narrow until the codebase enables more linters.
+# https://golangci-lint.run/docs/configuration/file/
+version: "2"
+
+run:
+  timeout: 10m
+  tests: true
+
+linters:
+  default: none
+  enable:
+    - govet

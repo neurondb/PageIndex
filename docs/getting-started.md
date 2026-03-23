@@ -23,8 +23,8 @@ This guide walks you from zero to a working **PDF** or **Markdown** tree build u
 ### From a local clone
 
 ```bash
-git clone https://github.com/neurondb/pageindex.git
-cd pageindex
+git clone https://github.com/neurondb/PageIndex.git
+cd PageIndex
 make build
 ```
 

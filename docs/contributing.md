@@ -3,7 +3,7 @@
 Thank you for your interest in contributing to PageIndex. This guide covers development workflow, style, and review expectations.
 
 > [!NOTE]
-> Community standards: please read [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) before participating. For security-sensitive issues, see [SECURITY.md](../SECURITY.md).
+> Community standards: please read [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) before participating. For security-sensitive issues, see [SECURITY.md](../SECURITY.md). For general help, see [SUPPORT.md](../SUPPORT.md).
 
 ## Table of contents
 
@@ -47,8 +47,8 @@ Thank you for your interest in contributing to PageIndex. This guide covers deve
 Clone and verify:
 
 ```bash
-git clone https://github.com/neurondb/pageindex.git
-cd pageindex
+git clone https://github.com/neurondb/PageIndex.git
+cd PageIndex
 go mod download
 ```
 

@@ -1,9 +1,8 @@
 ---
 name: Bug Report
-about: Create a report to help us improve
-title: '[BUG] '
-labels: bug
-assignees: ''
+description: Report unexpected behavior or a crash
+title: "[Bug] "
+labels: ["bug"]
 ---
 
 ## Description
