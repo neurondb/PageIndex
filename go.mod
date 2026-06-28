@@ -3,15 +3,14 @@ module github.com/neurondb/pageindex
 go 1.26.1
 
 require (
-	github.com/gen2brain/go-fitz v1.24.15
+	github.com/gen2brain/go-fitz v1.28.1
 	github.com/pkoukk/tiktoken-go v0.1.8
 	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
 	github.com/dlclark/regexp2 v1.10.0 // indirect
-	github.com/ebitengine/purego v0.8.4 // indirect
+	github.com/ebitengine/purego v0.10.1 // indirect
 	github.com/google/uuid v1.3.0 // indirect
-	github.com/jupiterrider/ffi v0.5.0 // indirect
 	golang.org/x/sys v0.33.0 // indirect
 )
